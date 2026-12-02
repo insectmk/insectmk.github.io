@@ -17,7 +17,7 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
-    <title>求生之路2插件开发环境搭建</title>
+    <title>求生之路2服务器插件开发环境搭建</title>
     <link href="https://insectmk.cn/posts/50a34091/"/>
     <id>https://insectmk.cn/posts/50a34091/</id>
     <published>2026-10-13T09:45:42.000Z</published>
@@ -103,9 +103,9 @@
     
     <category term="NAS" scheme="https://insectmk.cn/tags/NAS/"/>
     
-    <category term="异地组网" scheme="https://insectmk.cn/tags/%E5%BC%82%E5%9C%B0%E7%BB%84%E7%BD%91/"/>
-    
     <category term="节点小宝" scheme="https://insectmk.cn/tags/%E8%8A%82%E7%82%B9%E5%B0%8F%E5%AE%9D/"/>
+    
+    <category term="异地组网" scheme="https://insectmk.cn/tags/%E5%BC%82%E5%9C%B0%E7%BB%84%E7%BD%91/"/>
     
   </entry>
   
@@ -449,9 +449,9 @@
     <category term="教程" scheme="https://insectmk.cn/categories/%E6%95%99%E7%A8%8B/"/>
     
     
-    <category term="Docker" scheme="https://insectmk.cn/tags/Docker/"/>
-    
     <category term="Waline" scheme="https://insectmk.cn/tags/Waline/"/>
+    
+    <category term="Docker" scheme="https://insectmk.cn/tags/Docker/"/>
     
     <category term="Artalk" scheme="https://insectmk.cn/tags/Artalk/"/>
     
@@ -600,9 +600,9 @@
     <category term="程序配置" scheme="https://insectmk.cn/categories/%E7%A8%8B%E5%BA%8F%E9%85%8D%E7%BD%AE/"/>
     
     
-    <category term="Vue" scheme="https://insectmk.cn/tags/Vue/"/>
-    
     <category term="Nginx" scheme="https://insectmk.cn/tags/Nginx/"/>
+    
+    <category term="Vue" scheme="https://insectmk.cn/tags/Vue/"/>
     
     <category term="部署" scheme="https://insectmk.cn/tags/%E9%83%A8%E7%BD%B2/"/>
     
