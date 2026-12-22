@@ -15,8 +15,41 @@
     <atom:link href="https://insectmk.cn/rss2.xml" rel="self" type="application/rss+xml"/>
     
     <description>每天都要微笑</description>
-    <pubDate>Tue, 13 Oct 2026 09:45:42 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 07:45:18 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>从Minio迁移到Rustfs并配置PicGo</title>
+      <link>https://insectmk.cn/posts/3efa3c12/</link>
+      <guid>https://insectmk.cn/posts/3efa3c12/</guid>
+      <pubDate>Sat, 05 Dec 2026 18:37:18 GMT</pubDate>
+      
+        
+        
+          
+          
+      <description>&lt;h2 id=&quot;前言&quot;&gt;&lt;a href=&quot;#前言&quot; class=&quot;headerlink&quot;</description>
+          
+        
+      
+      
+      
+      
+      <category domain="https://insectmk.cn/categories/%E6%95%99%E7%A8%8B/">教程</category>
+      
+      
+      <category domain="https://insectmk.cn/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8/">服务器</category>
+      
+      <category domain="https://insectmk.cn/tags/PicGo/">PicGo</category>
+      
+      <category domain="https://insectmk.cn/tags/%E5%9B%BE%E5%BA%8A/">图床</category>
+      
+      <category domain="https://insectmk.cn/tags/%E8%BF%81%E7%A7%BB/">迁移</category>
+      
+      
+      <comments>https://insectmk.cn/posts/3efa3c12/#disqus_thread</comments>
+      
+    </item>
     
     <item>
       <title>求生之路2服务器插件开发环境搭建</title>
@@ -104,13 +137,13 @@
       <category domain="https://insectmk.cn/categories/%E6%95%99%E7%A8%8B/">教程</category>
       
       
+      <category domain="https://insectmk.cn/tags/%E5%BC%82%E5%9C%B0%E7%BB%84%E7%BD%91/">异地组网</category>
+      
       <category domain="https://insectmk.cn/tags/%E7%BB%BF%E8%81%94%E4%BA%91/">绿联云</category>
       
       <category domain="https://insectmk.cn/tags/NAS/">NAS</category>
       
       <category domain="https://insectmk.cn/tags/%E8%8A%82%E7%82%B9%E5%B0%8F%E5%AE%9D/">节点小宝</category>
-      
-      <category domain="https://insectmk.cn/tags/%E5%BC%82%E5%9C%B0%E7%BB%84%E7%BD%91/">异地组网</category>
       
       
       <comments>https://insectmk.cn/posts/3047c294/#disqus_thread</comments>
@@ -359,11 +392,11 @@
       
       <category domain="https://insectmk.cn/tags/1Panel/">1Panel</category>
       
+      <category domain="https://insectmk.cn/tags/Shell/">Shell</category>
+      
       <category domain="https://insectmk.cn/tags/%E7%BB%BF%E8%81%94%E4%BA%91/">绿联云</category>
       
       <category domain="https://insectmk.cn/tags/NAS/">NAS</category>
-      
-      <category domain="https://insectmk.cn/tags/Shell/">Shell</category>
       
       
       <comments>https://insectmk.cn/posts/2993ae7e/#disqus_thread</comments>
@@ -616,37 +649,6 @@
       
       
       <comments>https://insectmk.cn/posts/3bd27d88/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>解决Nginx部署Vue项目出现404</title>
-      <link>https://insectmk.cn/posts/782c9360/</link>
-      <guid>https://insectmk.cn/posts/782c9360/</guid>
-      <pubDate>Tue, 08 Apr 2025 02:01:57 GMT</pubDate>
-      
-        
-        
-          
-          
-      <description>&lt;h2 id=&quot;前言&quot;&gt;&lt;a href=&quot;#前言&quot; class=&quot;headerlink&quot;</description>
-          
-        
-      
-      
-      
-      
-      <category domain="https://insectmk.cn/categories/%E7%A8%8B%E5%BA%8F%E9%85%8D%E7%BD%AE/">程序配置</category>
-      
-      
-      <category domain="https://insectmk.cn/tags/Nginx/">Nginx</category>
-      
-      <category domain="https://insectmk.cn/tags/Vue/">Vue</category>
-      
-      <category domain="https://insectmk.cn/tags/%E9%83%A8%E7%BD%B2/">部署</category>
-      
-      
-      <comments>https://insectmk.cn/posts/782c9360/#disqus_thread</comments>
       
     </item>
     

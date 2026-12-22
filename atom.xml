@@ -6,7 +6,7 @@
   <link href="https://insectmk.cn/atom.xml" rel="self"/>
   
   <link href="https://insectmk.cn/"/>
-  <updated>2026-10-13T09:45:42.000Z</updated>
+  <updated>2026-12-22T07:45:18.000Z</updated>
   <id>https://insectmk.cn/</id>
   
   <author>
@@ -15,6 +15,37 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>从Minio迁移到Rustfs并配置PicGo</title>
+    <link href="https://insectmk.cn/posts/3efa3c12/"/>
+    <id>https://insectmk.cn/posts/3efa3c12/</id>
+    <published>2026-12-05T18:37:18.000Z</published>
+    <updated>2026-12-22T07:45:18.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;前言&quot;&gt;&lt;a href=&quot;#前言&quot; class=&quot;headerlink&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="教程" scheme="https://insectmk.cn/categories/%E6%95%99%E7%A8%8B/"/>
+    
+    
+    <category term="服务器" scheme="https://insectmk.cn/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8/"/>
+    
+    <category term="PicGo" scheme="https://insectmk.cn/tags/PicGo/"/>
+    
+    <category term="图床" scheme="https://insectmk.cn/tags/%E5%9B%BE%E5%BA%8A/"/>
+    
+    <category term="迁移" scheme="https://insectmk.cn/tags/%E8%BF%81%E7%A7%BB/"/>
+    
+  </entry>
   
   <entry>
     <title>求生之路2服务器插件开发环境搭建</title>
@@ -99,13 +130,13 @@
     <category term="教程" scheme="https://insectmk.cn/categories/%E6%95%99%E7%A8%8B/"/>
     
     
+    <category term="异地组网" scheme="https://insectmk.cn/tags/%E5%BC%82%E5%9C%B0%E7%BB%84%E7%BD%91/"/>
+    
     <category term="绿联云" scheme="https://insectmk.cn/tags/%E7%BB%BF%E8%81%94%E4%BA%91/"/>
     
     <category term="NAS" scheme="https://insectmk.cn/tags/NAS/"/>
     
     <category term="节点小宝" scheme="https://insectmk.cn/tags/%E8%8A%82%E7%82%B9%E5%B0%8F%E5%AE%9D/"/>
-    
-    <category term="异地组网" scheme="https://insectmk.cn/tags/%E5%BC%82%E5%9C%B0%E7%BB%84%E7%BD%91/"/>
     
   </entry>
   
@@ -338,11 +369,11 @@
     
     <category term="1Panel" scheme="https://insectmk.cn/tags/1Panel/"/>
     
+    <category term="Shell" scheme="https://insectmk.cn/tags/Shell/"/>
+    
     <category term="绿联云" scheme="https://insectmk.cn/tags/%E7%BB%BF%E8%81%94%E4%BA%91/"/>
     
     <category term="NAS" scheme="https://insectmk.cn/tags/NAS/"/>
-    
-    <category term="Shell" scheme="https://insectmk.cn/tags/Shell/"/>
     
   </entry>
   
@@ -576,35 +607,6 @@
     <category term="1Panel" scheme="https://insectmk.cn/tags/1Panel/"/>
     
     <category term="服务器迁移" scheme="https://insectmk.cn/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%BF%81%E7%A7%BB/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>解决Nginx部署Vue项目出现404</title>
-    <link href="https://insectmk.cn/posts/782c9360/"/>
-    <id>https://insectmk.cn/posts/782c9360/</id>
-    <published>2025-04-08T02:01:57.000Z</published>
-    <updated>2025-04-08T02:01:57.000Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;h2 id=&quot;前言&quot;&gt;&lt;a href=&quot;#前言&quot; class=&quot;headerlink&quot;</summary>
-        
-      
-    
-    
-    
-    <category term="程序配置" scheme="https://insectmk.cn/categories/%E7%A8%8B%E5%BA%8F%E9%85%8D%E7%BD%AE/"/>
-    
-    
-    <category term="Nginx" scheme="https://insectmk.cn/tags/Nginx/"/>
-    
-    <category term="Vue" scheme="https://insectmk.cn/tags/Vue/"/>
-    
-    <category term="部署" scheme="https://insectmk.cn/tags/%E9%83%A8%E7%BD%B2/"/>
     
   </entry>
   
