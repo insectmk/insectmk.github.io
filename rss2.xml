@@ -15,8 +15,27 @@
     <atom:link href="https://insectmk.cn/rss2.xml" rel="self" type="application/rss+xml"/>
     
     <description>每天都要微笑</description>
-    <pubDate>Tue, 22 Dec 2026 07:45:18 GMT</pubDate>
+    <pubDate>Thu, 31 Dec 2026 02:32:05 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>网站更新日志（2026/12/31~）</title>
+      <link>https://insectmk.cn/posts/17241f42/</link>
+      <guid>https://insectmk.cn/posts/17241f42/</guid>
+      <pubDate>Thu, 31 Dec 2026 02:32:05 GMT</pubDate>
+      
+      <description>记录服务器/网站的更新与维护</description>
+      
+      
+      
+      
+      <category domain="https://insectmk.cn/categories/%E6%97%A5%E5%BF%97/">日志</category>
+      
+      
+      <category domain="https://insectmk.cn/tags/%E4%B8%AA%E4%BA%BA%E7%BD%91%E7%AB%99/">个人网站</category>
+      
+      
+    </item>
     
     <item>
       <title>从Minio迁移到Rustfs并配置PicGo</title>
@@ -40,11 +59,11 @@
       
       <category domain="https://insectmk.cn/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8/">服务器</category>
       
-      <category domain="https://insectmk.cn/tags/PicGo/">PicGo</category>
-      
       <category domain="https://insectmk.cn/tags/%E5%9B%BE%E5%BA%8A/">图床</category>
       
       <category domain="https://insectmk.cn/tags/%E8%BF%81%E7%A7%BB/">迁移</category>
+      
+      <category domain="https://insectmk.cn/tags/PicGo/">PicGo</category>
       
       
       <comments>https://insectmk.cn/posts/3efa3c12/#disqus_thread</comments>
@@ -141,9 +160,9 @@
       
       <category domain="https://insectmk.cn/tags/NAS/">NAS</category>
       
-      <category domain="https://insectmk.cn/tags/%E5%BC%82%E5%9C%B0%E7%BB%84%E7%BD%91/">异地组网</category>
-      
       <category domain="https://insectmk.cn/tags/%E8%8A%82%E7%82%B9%E5%B0%8F%E5%AE%9D/">节点小宝</category>
+      
+      <category domain="https://insectmk.cn/tags/%E5%BC%82%E5%9C%B0%E7%BB%84%E7%BD%91/">异地组网</category>
       
       
       <comments>https://insectmk.cn/posts/3047c294/#disqus_thread</comments>
@@ -511,9 +530,9 @@
       <category domain="https://insectmk.cn/categories/%E6%95%99%E7%A8%8B/">教程</category>
       
       
-      <category domain="https://insectmk.cn/tags/Waline/">Waline</category>
-      
       <category domain="https://insectmk.cn/tags/Docker/">Docker</category>
+      
+      <category domain="https://insectmk.cn/tags/Waline/">Waline</category>
       
       <category domain="https://insectmk.cn/tags/Artalk/">Artalk</category>
       
@@ -620,35 +639,6 @@
       
       
       <comments>https://insectmk.cn/posts/df6809e8/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>基于1Panel的服务器迁移</title>
-      <link>https://insectmk.cn/posts/3bd27d88/</link>
-      <guid>https://insectmk.cn/posts/3bd27d88/</guid>
-      <pubDate>Fri, 09 May 2025 12:40:52 GMT</pubDate>
-      
-        
-        
-          
-          
-      <description>&lt;h2 id=&quot;前言&quot;&gt;&lt;a href=&quot;#前言&quot; class=&quot;headerlink&quot; title=&quot;前言&quot;&gt;&lt;/a&gt;前言&lt;/h2&gt;&lt;p&gt;最新发现一个非常划算的&lt;a</description>
-          
-        
-      
-      
-      
-      
-      <category domain="https://insectmk.cn/categories/%E6%95%99%E7%A8%8B/">教程</category>
-      
-      
-      <category domain="https://insectmk.cn/tags/1Panel/">1Panel</category>
-      
-      <category domain="https://insectmk.cn/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%BF%81%E7%A7%BB/">服务器迁移</category>
-      
-      
-      <comments>https://insectmk.cn/posts/3bd27d88/#disqus_thread</comments>
       
     </item>
     
